@@ -1,0 +1,90 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    background-color: beige;
+}
+.container {
+    width: 80%;
+    margin: auto;
+    overflow: hidden;
+    padding: 40px 0px;
+}
+nav {
+    background: #333;
+    color: #fff;
+    padding: 10px 0;
+}
+nav div {
+    display: flex;
+    justify-content: center;
+}
+nav a {
+    color: #fff;
+    padding: 12px 20px;
+    text-decoration: none;
+}
+nav a:hover {
+    background: #575757;
+}
+h1, h2, h3 {
+    color: blueviolet;
+}
+
+.cards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    text-align: center;
+}
+
+.card {
+    background: #f4f4f4;
+    padding: 20px;
+    margin: 20px 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    display: inline-block;
+}
+
+footer {
+    text-align: center;
+    padding: 10px 0;
+    background: #333;
+    color: #fff;
+    position: relative;
+    bottom: 0;
+    width: 100%;
+}
+
+.btn {
+    display: inline-block;
+    background: blueviolet;
+    color: #fff;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-family: 'Courier New', Courier, monospace;
+    margin-top: 10px;
+    font-size: 20pt;
+}
+
+.button {
+    display: inline-block;
+    background: red;
+    color: #fff;
+    padding: 10px 30px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-family: 'Courier New', Courier, monospace;
+    margin-top: 10px;
+    font-size: 20pt;
+}
+
+.btn:hover {
+    background: #5a2ea6;
+}
